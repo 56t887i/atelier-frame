@@ -69,4 +69,4 @@ body{font-family:"Manrope",Arial,sans-serif;font-size:15px}
 
 
 /* Hero CTA position — force the requested vertical offset */
-.hero-text > .button{position:relative!important;top:-64px!important;transform:none!important}
+.hero-text > .button{position:relative!important;top:-24px!important;transform:none!important}
