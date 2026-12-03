@@ -46,3 +46,23 @@ body{font-family:"Manrope",Arial,sans-serif;font-size:15px;-webkit-font-smoothin
 .map-label b{font-size:19px}.map-label small{font-size:9px}
 .booking-layout h2{font-size:clamp(46px,4.6vw,62px);font-weight:600}.booking-layout>div>p{font-size:14px;line-height:1.9}.booking-form label{font-size:12px}.booking-form input,.booking-form textarea,.booking-form select{font-size:14px;padding:14px 0}.booking-form>small{font-size:10px}
 @media(max-width:620px){.logo{font-size:29px}.nav{font-size:14px}.hero h1{font-size:clamp(47px,11vw,60px);line-height:1}.hero-text>p{font-size:14px}.intro h2,.section-top h2,.features h2,.price-intro h2,.rules h2{font-size:43px}.intro-main>p{font-size:14px}.featured-card b{font-size:34px}.featured-card small{font-size:13px}.statement p{font-size:32px}.feature-list h3{font-size:24px}.feature-list p{font-size:13px}.cta h2{font-size:clamp(40px,10vw,52px)}.page-hero h1{font-size:clamp(45px,11vw,58px)}.page-hero p{font-size:14px}.hall-info h2{font-size:48px}.hall-info>p,.hall-info li{font-size:13px}.price-row b{font-size:23px}.price-row strong{font-size:22px}.extras h2{font-size:39px}.extras-grid h3{font-size:24px}.extras-grid p{font-size:13px}.rules-list p{font-size:13px}.contact-details h2{font-size:48px}.contact-block p,.contact-block>a{font-size:14px}.booking-layout h2{font-size:43px}.booking-layout>div>p{font-size:14px}}
+
+
+/* ATELIER FRAME — stronger editorial typography */
+body{font-family:"Manrope",Arial,sans-serif;font-size:15px}
+.logo{font-size:29px;letter-spacing:-.7px}.logo small{font-size:9px;letter-spacing:2px}
+.nav{font-size:13px;gap:38px}.book-link{font-size:12px}.kicker{font-size:10px;letter-spacing:2.4px}
+.hero h1,.page-hero h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:-1.5px}
+.hero-text>p,.page-hero p{font-size:15px;line-height:1.85}.button{font-size:12px;letter-spacing:.3px}.hero-index{font-size:10px}
+.intro-label{font-size:10px}.intro h2,.section-top h2,.features h2,.price-intro h2,.rules h2,.hall-info h2,.contact-details h2,.booking-layout h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:-.6px}
+.intro-main>p,.hall-info>p,.price-intro>p,.contact-block p,.contact-block>a,.booking-layout>div>p{font-size:14px;line-height:1.9}.under-link{font-size:12px}
+.featured-card span{font-size:10px}.featured-card b{font-family:"Cormorant Garamond",Georgia,serif;font-size:34px;font-weight:600}.featured-card small{font-size:13px}
+.statement p{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(34px,4.2vw,54px);font-weight:600}.statement small{font-size:10px}
+.feature-list h3,.extras-grid h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;font-weight:600}.feature-list p,.extras-grid p{font-size:13px;line-height:1.85}.feature-list article>b{font-size:17px}
+.cta h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600}.footer-main p{font-size:12px;line-height:1.8}.footer-main>div{font-family:"Cormorant Garamond",Georgia,serif;font-size:24px}.footer-main>div small{font-family:"Manrope",sans-serif;font-size:10px}.footer-bottom{font-size:9px}
+.hall-info h2{font-size:62px}.hall-info li{font-size:13px;padding:11px 0}.hall-bottom strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:29px}.hall-bottom strong small{font-family:"Manrope",sans-serif;font-size:12px}
+.price-row b{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px}.price-row small,.price-row>a{font-size:12px}.price-row strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:27px}
+.extras h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:44px}.extras-grid article>span,.rules-list p b{font-size:11px}.rules-list p{font-size:13px;line-height:1.8}
+.contact-block small{font-size:10px}.map-label b{font-family:"Cormorant Garamond",Georgia,serif;font-size:20px}.map-label small{font-size:9px}
+.booking-form label{font-size:12px}.booking-form input,.booking-form textarea,.booking-form select{font-family:"Manrope",sans-serif;font-size:14px}.booking-form>small{font-size:10px}.form-message{font-size:12px}
+@media(max-width:620px){.logo{font-size:26px}.nav{font-size:14px}.hero h1{font-size:54px}.hero-text>p{font-size:14px}.intro h2,.section-top h2,.features h2,.price-intro h2,.rules h2{font-size:43px}.featured-card b{font-size:33px}.featured-card small{font-size:13px}.feature-list h3{font-size:23px}.feature-list p{font-size:13px}.cta h2{font-size:48px}.page-hero h1{font-size:54px}.hall-info h2{font-size:49px}.hall-info>p,.hall-info li{font-size:13px}.price-row b{font-size:24px}.price-row strong{font-size:25px}.contact-details h2{font-size:49px}.booking-layout h2{font-size:43px}}
