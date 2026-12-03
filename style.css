@@ -68,5 +68,3 @@ body{font-family:"Manrope",Arial,sans-serif;font-size:15px}
 @media(max-width:620px){.logo{font-size:26px}.nav{font-size:14px}.hero h1{font-size:54px}.hero-text>p{font-size:14px}.intro h2,.section-top h2,.features h2,.price-intro h2,.rules h2{font-size:43px}.featured-card b{font-size:33px}.featured-card small{font-size:13px}.feature-list h3{font-size:23px}.feature-list p{font-size:13px}.cta h2{font-size:48px}.page-hero h1{font-size:54px}.hall-info h2{font-size:49px}.hall-info>p,.hall-info li{font-size:13px}.price-row b{font-size:24px}.price-row strong{font-size:25px}.contact-details h2{font-size:49px}.booking-layout h2{font-size:43px}}
 
 
-/* Hero CTA position — force the requested vertical offset */
-.hero-text > .button{position:relative!important;top:-24px!important;transform:none!important}
