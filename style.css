@@ -71,4 +71,4 @@ body{font-family:"Manrope",Arial,sans-serif;font-size:15px}
 
 
 /* Hero CTA alignment on mobile: center it in the remaining space */
-@media(max-width:620px){.hero-cta{transform:translateY(-34px)!important}}
+@media(max-width:620px){.hero-cta{transform:translateY(-34px)!important;position:relative!important;top:-34px!important;margin-top:28px!important}}
